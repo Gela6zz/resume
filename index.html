@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Angela Mae Cabreros - Resume</title>
+
+<!-- Bootstrap CSS -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+<!-- Font Awesome Icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+body {
+  background: #b69d9d;
+  font-family: "Poppins", Arial, sans-serif;
+  color: #2c2c2c;
+  line-height: 1.7;
+  margin: 0;
+}
+h1,h2,h3,h4 { font-weight: 600; margin:0;}
+p, li { font-size:0.97rem; margin:0; }
+
+/* HEADER */
+.resume-header {
+  background-color: #000;
+  color: #fff;
+  padding: 40px 20px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.3);
+  text-align: center;
+}
+.name-title { font-size:2.9rem; letter-spacing:1px; margin-bottom:5px; cursor:pointer; }
+.job-title { font-size:1.2rem; opacity:0.9; }
+.profile-pic {
+  width: 180px;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 50%;
+  border:4px solid #fff;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.35);
+  margin-bottom: 15px;
+}
+
+/* LEFT COLUMN */
+.left-column {
+  background-color:#ffffff;
+  padding:20px;
+  border-radius:8px;
+  margin-bottom:20px;
+}
+.left-column .section-title {
+  color:#000;
+  border-bottom:2px solid #6a82fb;
+  font-size:1.4rem;
+  margin-bottom:14px;
+  padding-bottom:6px;
+  display:flex;
+  align-items:center;
+}
+.left-column .section-title i { margin-right:8px; color:#482023; }
+
+.personal-info li {
+  list-style:none;
+  margin-bottom:10px;
+  padding:10px 12px;
+  border-radius:6px;
+  border-left:4px solid #6a82fb;
+  background:#f8f8f8;
+  display:flex;
+  align-items:center;
+}
+.personal-info li i { margin-right:8px; color:#6a82fb; }
+
+/* SKILLS */
+.skill { margin-bottom:10px; }
+.skill-name { font-size:0.95rem; margin-bottom:3px; }
+.skill-bar { background:#e0e0e0; border-radius:5px; height:8px; overflow:hidden; }
+.skill-bar-inner { height:8px; border-radius:5px; background:#6a82fb; }
+
+/* RIGHT COLUMN SECTIONS */
+.section-title-right { font-size:1.4rem; margin-bottom:10px; border-bottom:3px solid #1d1d20; padding-bottom:6px; display:flex; align-items:center; }
+.section-title-right i { margin-right:8px; color:#482023; }
+.education-item { border-left:4px solid #322653; padding-left:10px; margin-bottom:10px; }
+
+/* FOOTER */
+footer { background:#1a1a1a; color:#fff; text-align:center; padding:14px 0; margin-top:50px; font-size:0.9rem; letter-spacing:1px; }
+
+/* RESPONSIVE ADJUSTMENTS */
+@media (max-width: 768px) {
+  .name-title { font-size: 2rem; }
+  .job-title { font-size: 1rem; }
+  .profile-pic { width: 140px; height: 140px; }
+  .left-column, .col-md-8 { padding: 15px; }
+}
+
+@media (max-width: 576px) {
+  .name-title { font-size: 1.6rem; }
+  .job-title { font-size: 0.95rem; }
+  .profile-pic { width: 120px; height: 120px; }
+  .left-column .section-title, .section-title-right { font-size:1.2rem; }
+}
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="resume-header">
+  <div class="container">
+    <img src="c:\Users\shaun\Downloads\ea817d32-852e-44b3-b284-e630c7620fe5.jpg" alt="Profile Picture" class="profile-pic">
+    <h1 class="name-title" id="nameTitle">Angela Mae C. Cabreros</h1>
+    <p class="job-title">Bachelor of Science in Information Technology</p>
+  </div>
+</header>
+
+<!-- MAIN CONTENT -->
+<div class="container my-5">
+  <div class="row g-4">
+    <!-- LEFT COLUMN -->
+    <div class="col-lg-4 col-md-12">
+      <div class="left-column" id="personal">
+        <h2 class="section-title"><i class="fa-solid fa-id-card"></i> Personal Info</h2>
+        <ul class="personal-info">
+          <li><i class="fa-solid fa-location-dot"></i> Cabaritan, Sto. Domingo Ilocos Sur</li>
+          <li><i class="fa-solid fa-cake-candles"></i> September 6, 2005 (20)</li>
+          <li><i class="fa-solid fa-flag"></i> Filipino</li>
+          <li><i class="fa-solid fa-user"></i> Single</li>
+        </ul>
+
+        <h2 class="section-title mt-4" id="skills"><i class="fa-solid fa-gears"></i> Skills</h2>
+        <div class="skill"><div class="skill-name">Web Development</div><div class="skill-bar"><div class="skill-bar-inner" style="width:90%"></div></div></div>
+        <div class="skill"><div class="skill-name">Graphic Design</div><div class="skill-bar"><div class="skill-bar-inner" style="width:80%"></div></div></div>
+        <div class="skill"><div class="skill-name">Communication</div><div class="skill-bar"><div class="skill-bar-inner" style="width:85%"></div></div></div>
+        <div class="skill"><div class="skill-name">Git & GitHub</div><div class="skill-bar"><div class="skill-bar-inner" style="width:75%"></div></div></div>
+
+        <h2 class="section-title mt-4" id="languages"><i class="fa-solid fa-language"></i> Languages</h2>
+        <ul class="personal-info">
+          <li><i class="fa-solid fa-comment"></i> English</li>
+          <li><i class="fa-solid fa-comment"></i> Filipino (Tagalog)</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- RIGHT COLUMN -->
+    <div class="col-lg-8 col-md-12">
+      <section id="objective">
+        <h2 class="section-title-right"><i class="fa-solid fa-bullseye"></i> Objective</h2>
+        <p>To gain valuable knowledge and hands-on experience in the field of Information Technology while contributing positively to the organization through hard work, dedication, and continuous learning.</p>
+      </section>
+
+      <section id="contact">
+        <h2 class="section-title-right"><i class="fa-solid fa-phone"></i> Contact Info</h2>
+        <p><strong>Email:</strong> angelamaecabreros2005@email.com</p>
+        <p><strong>Phone:</strong> +63 961 978 6130</p>
+        <p><strong>Facebook:</strong> Angela Mae Cabreros</p>
+      </section>
+
+      <section id="education">
+        <h2 class="section-title-right"><i class="fa-solid fa-graduation-cap"></i> Education</h2>
+        <div class="education-item">Primary Level: Cabaritan Elementary School – With Honors</div>
+        <div class="education-item">Secondary Level: Naglaoa-an National High School – With Honors</div>
+        <div class="education-item">College Level: Ilocos Sur Community College (Present) – Associate in Computer Technology</div>
+      </section>
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>| ANGELA MAE C. CABREROS</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+document.getElementById('nameTitle').addEventListener('click', function() {
+  alert('Hello! This is Angela Mae C. Cabreros\'s Resume.');
+});
+</script>
+</body>
+</html>

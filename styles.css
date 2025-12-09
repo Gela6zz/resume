@@ -1,0 +1,27 @@
+/* HEADER BLACK BACKGROUND */
+.resume-header {
+    background-color: #662929 !important; /* force black */
+    color: #ffffff;                        /* white text */
+    padding: 55px 0;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.3);
+}
+
+/* LEFT COLUMN WHITE BACKGROUND */
+.left-column {
+    background-color: #ffffff !important; /* white background */
+    color: #c3b7b7;                       /* dark text */
+    padding: 20px;
+    border-radius: 8px;
+}
+
+/* PERSONAL INFO LIST */
+.personal-info li {
+    background-color: #ffffff !important; /* white background */
+    color: #fdf0f0;                       /* dark text */
+    border-left: 4px solid #6a82fb;
+    padding: 6px 10px;
+    margin-bottom: 8px;
+    border-radius: 4px;
+}
+
+/* Rest of your styles remain the same */
